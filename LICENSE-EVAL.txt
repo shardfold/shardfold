@@ -1,0 +1,19 @@
+Shardfold v1.2.3 Evaluation License
+Proprietary and confidential. All rights reserved.
+
+The recipient may use the supplied Shardfold software and documentation for
+internal evaluation. The read-only `shardfold-eval bench` command has no data
+size or run count limit. The SDK and other CLI operations may be evaluated
+without a key on inputs up to 1 GiB (1,073,741,824 bytes) of original data per
+file or per shard for sharded models.
+
+Production use above 1 GiB requires a separate commercial license and a valid
+Shardfold SFLD1 token that covers the operation. This evaluation license
+grants no production rights.
+
+Keep the software and documentation confidential. Reverse engineering,
+decompilation, disassembly, redistribution, and removal of proprietary notices
+are prohibited except where applicable law expressly permits the activity.
+
+The software and documentation are provided as is, without express or implied
+warranties. All rights outside this evaluation grant are reserved.
