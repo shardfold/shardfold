@@ -1,5 +1,7 @@
 # ShardFold
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shardfold/shardfold/blob/main/examples/shardfold_v123_demo.ipynb)
+
 ShardFold is a lossless compression tool for AI model weights. This repository distributes CPU evaluation packages for the ShardFold command-line tool and Python SDK.
 
 | Version | CPU evaluation packages |
