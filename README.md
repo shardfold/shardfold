@@ -22,7 +22,7 @@ See [LICENSE-EVAL.txt](LICENSE-EVAL.txt) for the evaluation terms. Visit [shardf
 | Qwen2.5-0.5B (BF16) | 33.59% | 6.72 | 805.50 | PASS |
 | Qwen3-0.6B (FP8) | 25.75% | 7.91 | 772.08 | PASS |
 
-[Full in-memory tables](https://github.com/shardfold/shardfold-benchmarks#in-memory-decompression-cold-start--model-loading) Â· [Full file-to-file tables](https://github.com/shardfold/shardfold-benchmarks#v123-cli-on-disk-file-to-file)
+[Full in-memory tables](https://github.com/shardfold/shardfold-benchmarks#in-memory-decompression-cold-start--model-loading) · [Full file-to-file tables](https://github.com/shardfold/shardfold-benchmarks#v123-cli-on-disk-file-to-file)
 
 ## Usage & Examples
 
